@@ -1,10 +1,11 @@
 # markov177.github.io
 
-Source of <https://markov.is-a.dev>, a blog of short recaps of my projects.
-When I finish one, I post a short write-up there: what it is, why I made it,
-how it works, and what I learned or would do differently, with a link to the
-code where there is any. The posts are written for people, not search engines,
-and each one should take a few minutes to read.
+Source of <https://markov.is-a.dev>, a log of recaps of my projects, kept as
+documentation and a timeline for myself. When I finish one, I add a write-up
+there: what it is, why it was made, how it works (the technical details, with
+each technology's role and a link to its docs), and which of my own templates
+and rules turned out problematic, with a link to the code where there is any.
+They are not written to interest other readers.
 
 It's a small Jekyll site served by GitHub Pages with the
 [hacker](https://github.com/pages-themes/hacker) theme. GitHub Pages builds the

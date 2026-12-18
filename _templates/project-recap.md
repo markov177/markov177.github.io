@@ -8,8 +8,9 @@ repo: ""   # optional: main link to the code (any host); shown in the footer
 
 <!--
 Copy this file to _posts/YYYY-MM-DD-short-name.md and fill it in.
-Keep it short and readable: a few paragraphs, not a changelog.
-Delete any section that doesn't apply.
+These posts are documentation and a timeline for myself: favor technical
+detail, with each technology's role and a docs link. Delete any section that
+doesn't apply.
 -->
 
 # {{ page.title }}
@@ -30,13 +31,16 @@ Related projects: list each, linking its post if one exists with
 
 ## How it works
 
-A high-level overview: main pieces, tools and languages. No step-by-step.
+The technical implementation: main pieces, and for each language, tool or
+service, what it does in this project (files, settings) with a link to its
+documentation. Explain non-obvious mechanisms well enough to rebuild them.
 
 ## What I learned or would change
 
 User-defined templates, directives, skills, kickoff briefs and similar that
 turned out problematic or ill-defined during the project. For each: what is
-wrong, where, and the suggested change. Technical lessons belong in "How it
+wrong, where, and the suggested change. List only what is still open;
+anything simple enough to fix during the project is fixed, not recorded. Technical lessons belong in "How it
 works" next to the part they concern.
 
 ## Status and links
