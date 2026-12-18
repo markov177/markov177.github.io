@@ -25,6 +25,8 @@ site itself on every push to `main`, so there is no CI or build step to run.
 
 Every post uses `layout: default`, the only layout the theme provides. The home
 page lists posts newest first, and they also go into `/feed.xml`.
+Each post ends with a footer linking to itself and to every one of my GitHub
+repos it links to (plus `repo` from the front matter).
 
 ## Local preview
 
@@ -47,7 +49,8 @@ but prints a warning.
 |---|---|
 | `_config.yml` | Site title, description, theme, plugins |
 | `index.md` | Home page: the list of posts |
-| `_layouts/default.html` | Copy of the theme layout; header button links the GitHub profile |
+| `_layouts/default.html` | Copy of the theme layout: header button links the GitHub profile, posts get a footer |
+| `_includes/post-footer.html` | Post footer: link to the post, and to my GitHub repos it mentions |
 | `_posts/` | Posts, `YYYY-MM-DD-slug.md` |
 | `_templates/project-recap.md` | Skeleton for new recap posts (not published) |
 | `CNAME` | Custom domain (`markov.is-a.dev`). Don't edit |

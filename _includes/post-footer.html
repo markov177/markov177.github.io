@@ -1,0 +1,40 @@
+{%- comment -%}
+  Footer for posts: a self-link, plus links to the owner's GitHub repos.
+  Repos come from the post's `repo` front matter and from every link or
+  mention of https://github.com/<owner>/<repo> in the post body, de-duplicated.
+  The owner comes from site.github.owner_url (jekyll-github-metadata).
+{%- endcomment -%}
+{%- assign owner_url = site.github.owner_url | append: "/" -%}
+{%- assign repo_urls = "" | split: "" -%}
+{%- if page.repo and page.repo != "" -%}
+  {%- assign repo_urls = repo_urls | push: page.repo -%}
+{%- endif -%}
+{%- assign chunks = include.content | split: owner_url -%}
+{%- for chunk in chunks offset: 1 -%}
+  {%- assign name = chunk | split: '"' | first | split: "<" | first | split: "/" | first
+      | split: "#" | first | split: "?" | first | split: " " | first | split: ")" | first
+      | split: "," | first | split: ";" | first | split: "'" | first | strip -%}
+  {%- assign tail = name | slice: -1, 1 -%}
+  {%- if tail == "." -%}
+    {%- assign len = name.size | minus: 1 -%}{%- assign name = name | slice: 0, len -%}
+  {%- endif -%}
+  {%- assign tail = name | slice: -4, 4 -%}
+  {%- if tail == ".git" -%}
+    {%- assign len = name.size | minus: 4 -%}{%- assign name = name | slice: 0, len -%}
+  {%- endif -%}
+  {%- if name != "" -%}
+    {%- assign url = owner_url | append: name -%}
+    {%- assign repo_urls = repo_urls | push: url -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign repo_urls = repo_urls | uniq -%}
+<footer class="post-footer">
+  <hr>
+  <p>Link to this post: <a href="{{ page.url | absolute_url }}">{{ page.url | absolute_url }}</a></p>
+  {%- if repo_urls.size > 0 %}
+  <p>{% if repo_urls.size == 1 %}Repo{% else %}Repos{% endif %}:
+    {% for url in repo_urls -%}
+      <a href="{{ url }}">{{ url | remove: "https://github.com/" | remove: "http://github.com/" }}</a>{% unless forloop.last %} · {% endunless %}
+    {%- endfor %}</p>
+  {%- endif %}
+</footer>

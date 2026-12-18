@@ -3,7 +3,7 @@ layout: default
 title: "Project name"
 date: YYYY-MM-DD
 tags: []
-repo: ""   # optional: link to the code, leave empty if none
+repo: ""   # optional: main link to the code (any host); shown in the footer
 ---
 
 <!--
@@ -34,7 +34,5 @@ Surprises, dead ends, things I'd do differently next time.
 
 ## Status and links
 
-Finished, in use, abandoned, or on hold.
-{% if page.repo and page.repo != "" %}
-Code: <{{ page.repo }}>
-{% endif %}
+Finished, in use, abandoned, or on hold. (The footer adds a link to this post
+and to every one of my GitHub repos linked in it, plus `repo` if set.)

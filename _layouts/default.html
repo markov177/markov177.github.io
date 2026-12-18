@@ -1,7 +1,8 @@
 {% comment %}
-  Copy of pages-themes/hacker@v0.2.0 _layouts/default.html. Only change: the
+  Copy of pages-themes/hacker@v0.2.0 _layouts/default.html. Changes: the
   header button links to the GitHub profile (site.github.owner_url) and not
-  this repo. Re-copy if the theme version in _config.yml changes.
+  this repo, and posts get _includes/post-footer.html. Re-copy if the
+  theme version in _config.yml changes.
 {% endcomment -%}
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
@@ -37,6 +38,7 @@
     <div class="container">
       <section id="main_content">
         {{ content }}
+        {% if page.collection == "posts" %}{% include post-footer.html content=content %}{% endif %}
       </section>
     </div>
   </body>
