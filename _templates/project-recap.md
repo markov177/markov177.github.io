@@ -39,8 +39,11 @@ documentation. Explain non-obvious mechanisms well enough to rebuild them.
 
 User-defined templates, directives, skills, kickoff briefs and similar that
 turned out problematic or ill-defined during the project. For each: what is
-wrong, where, and the suggested change. List only what is still open;
-anything simple enough to fix during the project is fixed, not recorded. Technical lessons belong in "How it
+wrong, where, and the suggested change. List only what is still open. Fix
+contradictions inside the project's own files during the project; report
+discrepancies in shared rules, templates and skills (e.g. a path moved in one
+rule file but not in files that cite it) with the commits, the exact old and
+new values, and every file that still disagrees. Technical lessons belong in "How it
 works" next to the part they concern.
 
 ## Status and links
