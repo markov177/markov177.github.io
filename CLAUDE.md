@@ -30,7 +30,7 @@ stops for review. It never commits or pushes.
   doesn't print the title, so posts start with `# {{ page.title }}` and a
   date line.
 - `_templates/project-recap.md`: recap skeleton. Jekyll ignores `_templates/`.
-  Sections: What it is / Why I made it / How it works / What I learned or
+  Sections: What it is / Why this was made / How it works / What I learned or
   would change / Status and links.
 - `CNAME`: `markov.is-a.dev`. **Never touch it.** It points the domain at the site.
 - `Gemfile`: `github-pages` (same versions as Pages), `webrick`, and

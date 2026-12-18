@@ -20,9 +20,13 @@ Delete any section that doesn't apply.
 
 One or two sentences: what the project is and who or what it's for.
 
-## Why I made it
+## Why this was made
 
-The problem or itch that started it.
+A brief summary of the project's initial prompt or goal (e.g. the Goal in its
+`KICKOFF.md`): the problem or need that started it.
+
+Related projects: list each, linking its post if one exists with
+`[title]({% post_url YYYY-MM-DD-slug %})`; otherwise just name it.
 
 ## How it works
 
