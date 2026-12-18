@@ -34,7 +34,10 @@ A high-level overview: main pieces, tools and languages. No step-by-step.
 
 ## What I learned or would change
 
-Surprises, dead ends, things I'd do differently next time.
+User-defined templates, directives, skills, kickoff briefs and similar that
+turned out problematic or ill-defined during the project. For each: what is
+wrong, where, and the suggested change. Technical lessons belong in "How it
+works" next to the part they concern.
 
 ## Status and links
 
