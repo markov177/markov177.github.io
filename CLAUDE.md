@@ -42,6 +42,11 @@ stops for review. It never commits or pushes.
 bundle install          # gems go to vendor/bundle (.bundle/config, untracked)
 JEKYLL_GITHUB_TOKEN="$(gh auth token)" bundle exec jekyll serve
 ```
+The preview normally runs as the user service
+`systemd/markov-blog-preview.service` (linked into `~/.config/systemd/user`;
+`systemctl --user start|stop|status markov-blog-preview`, log via
+`journalctl --user -u markov-blog-preview`). If it's running, port 4000 is
+taken: use it, or build to a temp dir with `jekyll build -d /tmp/...`.
 The token stops the "No GitHub API authentication" warning from
 jekyll-github-metadata. The build should print no warnings.
 

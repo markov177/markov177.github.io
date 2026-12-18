@@ -39,7 +39,18 @@ bundle install
 JEKYLL_GITHUB_TOKEN="$(gh auth token)" bundle exec jekyll serve
 ```
 
-Then open <http://127.0.0.1:4000>. The token is only used to look up repo
+Then open <http://127.0.0.1:4000>.
+
+Or run it as a user service (`systemd/markov-blog-preview.service`, same
+command, rebuilds on save):
+
+```
+systemctl --user link ~/coding/claude/markov177.github.io/systemd/markov-blog-preview.service
+systemctl --user start markov-blog-preview     # stop / status / restart
+journalctl --user -u markov-blog-preview -f    # build log
+```
+
+`systemctl --user enable markov-blog-preview` starts it at every login. The token is only used to look up repo
 metadata for the "View on GitHub" button. Without it the site still builds
 but prints a warning.
 
@@ -55,3 +66,4 @@ but prints a warning.
 | `_templates/project-recap.md` | Skeleton for new recap posts (not published) |
 | `CNAME` | Custom domain (`markov.is-a.dev`). Don't edit |
 | `Gemfile` | Local preview only; GitHub Pages ignores it |
+| `systemd/markov-blog-preview.service` | User service running the local preview |
