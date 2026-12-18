@@ -1,3 +1,18 @@
 remote_theme: pages-themes/hacker@v0.2.0
 title: Markov's homepage
-description: I might put something here some day.
+description: Short recaps of projects I've built, what each one does and what I learned along the way.
+url: "https://markov.is-a.dev"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Repo files that are not part of the site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - CLAUDE.md
+  - KICKOFF.md
