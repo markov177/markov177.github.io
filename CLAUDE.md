@@ -37,14 +37,9 @@ JEKYLL_GITHUB_TOKEN="$(gh auth token)" bundle exec jekyll serve
 The token stops the "No GitHub API authentication" warning from
 jekyll-github-metadata. The build should print no warnings.
 
-If `bundle` says "running version of Bundler (4.0.2) does not match ... (4.0.3)",
-the stray RubyGems from an old root `gem update --system` in
-`/usr/lib/ruby/site_ruby/` is back (see `~/.claude/environment-fixes.md`).
-Until the user removes it, prefix commands with
-`RUBYLIB=$PWD/vendor/ruby-shim`, a directory of symlinks to the packaged
-`/usr/lib/ruby/3.4.0/{rubygems,rubygems.rb,bundler,bundler.rb}`. Don't put
-all of `/usr/lib/ruby/3.4.0` on `RUBYLIB`: it shadows the bundled `json` gem
-and Jekyll crashes.
+If `bundle` reports a Bundler version mismatch, see the Ruby/bundler entry in
+`~/.claude/environment-fixes.md` (stray RubyGems in `/usr/lib/ruby/site_ruby/`,
+removed 2026-12-18).
 
 ## Rules
 - Arch Linux: pacman (or yay for AUR), never apt. Prefer open-source tools.
