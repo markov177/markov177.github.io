@@ -1,0 +1,12 @@
+# Jekyll build output and cache
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Bundler (gems are installed locally into vendor/bundle)
+.bundle/
+vendor/
+
+# Local Claude Code settings
+.claude/settings.local.json
