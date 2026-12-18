@@ -16,6 +16,9 @@ stops for review. It never commits or pushes.
 - `_config.yml`: `remote_theme: pages-themes/hacker@v0.2.0`; plugins
   jekyll-remote-theme, jekyll-feed, jekyll-seo-tag; `exclude` keeps repo-only
   files (README, CLAUDE.md, KICKOFF.md, Gemfile, vendor) out of the site.
+- `_layouts/default.html`: copy of the hacker v0.2.0 layout; the only change
+  is the header button, "GitHub profile" (`site.github.owner_url`) in place
+  of "View on GitHub" (this repo). Re-copy it if the theme version changes.
 - `index.md`: lists `site.posts` newest first (date + linked title).
 - `_posts/YYYY-MM-DD-slug.md`: posts. Front matter: `layout: default`, `title`
   (recaps also `date`, `tags`, optional `repo`). The theme's `default` layout

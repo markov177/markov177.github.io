@@ -1,7 +1,12 @@
 # markov177.github.io
 
-Source of <https://markov.is-a.dev>, a small Jekyll blog of project recaps,
-served by GitHub Pages with the
+Source of <https://markov.is-a.dev>, a blog of short recaps of my projects.
+When I finish one, I post a short write-up there: what it is, why I made it,
+how it works, and what I learned or would do differently, with a link to the
+code where there is any. The posts are written for people, not search engines,
+and each one should take a few minutes to read.
+
+It's a small Jekyll site served by GitHub Pages with the
 [hacker](https://github.com/pages-themes/hacker) theme. GitHub Pages builds the
 site itself on every push to `main`, so there is no CI or build step to run.
 
@@ -42,6 +47,7 @@ but prints a warning.
 |---|---|
 | `_config.yml` | Site title, description, theme, plugins |
 | `index.md` | Home page: the list of posts |
+| `_layouts/default.html` | Copy of the theme layout; header button links the GitHub profile |
 | `_posts/` | Posts, `YYYY-MM-DD-slug.md` |
 | `_templates/project-recap.md` | Skeleton for new recap posts (not published) |
 | `CNAME` | Custom domain (`markov.is-a.dev`). Don't edit |
