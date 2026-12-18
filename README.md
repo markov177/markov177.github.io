@@ -1,12 +1,48 @@
-Invasions is killing my will to play the game : TheFirstDescendant 
-=============================================
+# markov177.github.io
 
-Whoever designed that stupid game mode with those stupid overcomplicated puzzle needs to be fired. I don't play a looter shooter to solve PUZZLES. I HATE PUZZLES. Especially when failing the puzzle is leading to a TEAM WIPE. I quit Lost Ark for that same reason. One guy failing a puzzle or mechanic and boom team wipe.
+Source of <https://markov.is-a.dev>, a small Jekyll blog of project recaps,
+served by GitHub Pages with the
+[hacker](https://github.com/pages-themes/hacker) theme. GitHub Pages builds the
+site itself on every push to `main`, so there is no CI or build step to run.
 
-This is NOT fun. This mode needs a total REWORK. Or we need an alternative source of gold farm. I can't progress without gold , and every other game modes provide little to no gold.
+## How to add a post
 
-Im wasting minimum an hour trying to do daily 4 invasions. I tried with matchmaking aswell , nobody has a clue to what we should do. There is no guide , no hints , absolutely NOTHING that can help us in-game. Also , there are bugs. I tried once to shoot the door eyes with the special beam rifle , 4 shoots in the eye and it didn't explode. We had to do the entire puzzle AGAIN....
+1. Copy the template into `_posts/`, naming the file by date and a short slug:
 
-Nexon , please rework invasions. Get rid of the puzzles !
+   ```
+   cp _templates/project-recap.md _posts/2026-12-31-my-project.md
+   ```
 
-* some random Reddit post
+2. Fill in the front matter (`title`, `date`, `tags`, and `repo` if there is
+   code to link to) and the sections. Delete any section that doesn't fit.
+3. Preview it locally (below), then commit and push. It goes live a minute or
+   two after the push.
+
+Every post uses `layout: default`, the only layout the theme provides. The home
+page lists posts newest first, and they also go into `/feed.xml`.
+
+## Local preview
+
+Needs `ruby` and `base-devel` (pacman). Gems are installed into
+`vendor/bundle` (set in `.bundle/config`, which is not committed):
+
+```
+bundle config set --local path vendor/bundle
+bundle install
+JEKYLL_GITHUB_TOKEN="$(gh auth token)" bundle exec jekyll serve
+```
+
+Then open <http://127.0.0.1:4000>. The token is only used to look up repo
+metadata for the "View on GitHub" button. Without it the site still builds
+but prints a warning.
+
+## Files
+
+| Path | What |
+|---|---|
+| `_config.yml` | Site title, description, theme, plugins |
+| `index.md` | Home page: the list of posts |
+| `_posts/` | Posts, `YYYY-MM-DD-slug.md` |
+| `_templates/project-recap.md` | Skeleton for new recap posts (not published) |
+| `CNAME` | Custom domain (`markov.is-a.dev`). Don't edit |
+| `Gemfile` | Local preview only; GitHub Pages ignores it |
