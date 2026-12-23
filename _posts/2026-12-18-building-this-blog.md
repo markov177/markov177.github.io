@@ -2,6 +2,7 @@
 layout: default
 title: "Building this blog"
 date: 2026-12-18
+published: false   # superseded by 2026-12-23-building-this-blog.md; kept for comparison
 tags: ["jekyll", "github-pages", "meta"]
 repo: "https://github.com/markov177/markov177.github.io"
 ---
