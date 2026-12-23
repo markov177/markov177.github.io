@@ -35,6 +35,10 @@ The technical implementation: main pieces, and for each language, tool or
 service, what it does in this project (files, settings) with a link to its
 documentation. Explain non-obvious mechanisms well enough to rebuild them.
 
+End each entry with *Origin:* and how it came to be used: already in place, a
+pre-defined skill/MCP server/plugin, specified in the kickoff or a brief,
+suggested by me, suggested or added by Claude, or came with another tool.
+
 ## What I learned or would change
 
 Problems identified during the project that are still open or would change how
