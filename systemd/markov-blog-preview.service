@@ -1,15 +1,15 @@
 # User-scope service for the local preview of markov.is-a.dev.
 # Install (symlink into ~/.config/systemd/user):
-#   systemctl --user link ~/coding/claude/markov177.github.io/systemd/markov-blog-preview.service
+#   systemctl --user link ~/coding/claude/legacy/markov177.github.io/systemd/markov-blog-preview.service
 # Then: systemctl --user start|stop|status markov-blog-preview
 #       journalctl --user -u markov-blog-preview -f
 [Unit]
 Description=Local preview of markov.is-a.dev (jekyll serve on 127.0.0.1:4000)
-Documentation=file://%h/coding/claude/markov177.github.io/README.md
+Documentation=file://%h/coding/claude/legacy/markov177.github.io/README.md
 
 [Service]
 Type=simple
-WorkingDirectory=%h/coding/claude/markov177.github.io
+WorkingDirectory=%h/coding/claude/legacy/markov177.github.io
 # $$ passes a literal $ to sh; the token only feeds jekyll-github-metadata
 ExecStart=/bin/sh -c 'JEKYLL_GITHUB_TOKEN="$$(gh auth token)" exec bundle exec jekyll serve --host 127.0.0.1 --port 4000'
 Restart=on-failure

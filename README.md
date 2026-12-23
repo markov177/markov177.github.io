@@ -46,7 +46,7 @@ Or run it as a user service (`systemd/markov-blog-preview.service`, same
 command, rebuilds on save):
 
 ```
-systemctl --user link ~/coding/claude/markov177.github.io/systemd/markov-blog-preview.service
+systemctl --user link ~/coding/claude/legacy/markov177.github.io/systemd/markov-blog-preview.service
 systemctl --user start markov-blog-preview     # stop / status / restart
 journalctl --user -u markov-blog-preview -f    # build log
 ```

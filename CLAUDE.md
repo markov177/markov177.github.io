@@ -9,7 +9,7 @@ technology with its role and a docs link), and which user-defined templates or
 rules proved problematic. GitHub Pages builds it with its built-in Jekyll on
 push, so there is no CI.
 
-A planned skill, `blog-wrapup` (to live in `~/coding/claude/skills/blog-wrapup/`),
+A planned skill, `blog-wrapup` (to live in `~/coding/claude/legacy/skills/blog-wrapup/`),
 will draft recap posts into `_posts/` from a finished project's README, git log
 and file tree, using `_templates/project-recap.md`. It writes the draft and
 stops for review. It never commits or pushes.
