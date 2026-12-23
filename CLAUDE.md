@@ -5,8 +5,8 @@ Jekyll blog at <https://markov.is-a.dev> (repo `markov177/markov177.github.io`,
 default branch `main`). It holds recap posts about finished projects, kept as
 documentation and a timeline for the owner, not as posts of interest to others:
 what each one is, why it was made, how it works (technical detail, each
-technology with its role and a docs link), and which user-defined templates or
-rules proved problematic. GitHub Pages builds it with its built-in Jekyll on
+technology with its role and a docs link), and which problems came up, mainly
+with user-defined templates and rules. GitHub Pages builds it with its built-in Jekyll on
 push, so there is no CI.
 
 A planned skill, `blog-wrapup` (to live in `~/coding/claude/legacy/skills/blog-wrapup/`),

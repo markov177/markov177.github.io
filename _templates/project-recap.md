@@ -37,14 +37,21 @@ documentation. Explain non-obvious mechanisms well enough to rebuild them.
 
 ## What I learned or would change
 
-User-defined templates, directives, skills, kickoff briefs and similar that
-turned out problematic or ill-defined during the project. For each: what is
-wrong, where, and the suggested change. List only what is still open. Fix
+Problems identified during the project that are still open or would change how
+the next one is done. For each: what is wrong, where, what it caused, and the
+suggested change.
+
+First, and in the most detail: user-defined templates, directives, skills,
+kickoff briefs and similar that turned out problematic or ill-defined. Fix
 contradictions inside the project's own files during the project; report
 discrepancies in shared rules, templates and skills (e.g. a path moved in one
 rule file but not in files that cite it) with the commits, the exact old and
-new values, and every file that still disagrees. Technical lessons belong in "How it
-works" next to the part they concern.
+new values, and every file that still disagrees.
+
+Then everything else: e.g. wrong design or tool choices, costly dead ends,
+remaining limits and bugs, testing gaps, trouble with the setup or third-party
+tools, how the work with Claude Code went. Solved technical problems belong in
+"How it works" next to the part they concern, unless the lesson reaches further.
 
 ## Status and links
 
