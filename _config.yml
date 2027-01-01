@@ -1,6 +1,6 @@
 remote_theme: pages-themes/hacker@v0.2.0
 title: Markov's homepage
-description: Short recaps of projects I've built, what each one does and what I learned along the way.
+description: Projects I've built, what was surprising about them, and how to do it yourself.
 url: "https://markov.is-a.dev"
 
 plugins:
