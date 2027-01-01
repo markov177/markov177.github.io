@@ -2,15 +2,15 @@
 
 ## Purpose
 Jekyll blog at <https://markov.is-a.dev> (repo `markov177/markov177.github.io`,
-default branch `main`). It holds recap posts about finished projects, kept as
-documentation and a timeline for the owner, not as posts of interest to others:
-what each one is, why it was made, how it works (technical detail, each
-technology with its role, a docs link and how it came to be used), and which
-problems came up, mainly with user-defined templates and rules. GitHub Pages
+default branch `main`). It holds posts about finished projects, written to
+be interesting to read for someone who doesn't know the project: what started it,
+what was surprising or hard, and how to build or use the result. Problems with the
+owner's own rules, templates and skills don't go here but to `~/miyo/context/notes/`.
+GitHub Pages
 builds it with its built-in Jekyll on push, so there is no CI.
 
 The `blog-wrapup` skill (in `~/coding/claude/legacy/skills/blog-wrapup/`)
-drafts recap posts into `_posts/` from a finished project's README, git log
+drafts posts into `_posts/` from a finished project's README, git log
 and file tree, using `_templates/project-recap.md`. It writes the draft and
 stops for review. It never commits or pushes.
 
@@ -32,8 +32,8 @@ stops for review. It never commits or pushes.
   doesn't print the title, so posts start with `# {{ page.title }}` and a
   date line.
 - `_templates/project-recap.md`: recap skeleton. Jekyll ignores `_templates/`.
-  Sections: What it is / Why this was made / How it works / What I learned or
-  would change / Status and links.
+  Sections, as a starting point: an opening / The interesting part / Do it yourself /
+  What it can't do.
 - `CNAME`: `markov.is-a.dev`. **Never touch it.** It points the domain at the site.
 - `Gemfile`: `github-pages` (same versions as Pages), `webrick`, and
   `faraday-retry` (silences an Octokit warning). Local preview only.
